@@ -494,3 +494,39 @@ html,
         outline-offset: 0;
     }
 }
+/* FIX MOBILE FORM - KEEP SCREEN STABLE */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+@media screen and (max-width: 768px) {
+
+    input,
+    textarea,
+    select {
+        font-size: 16px !important;
+        transform: none !important;
+        zoom: 1 !important;
+        -webkit-appearance: none;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+        font-size: 16px !important;
+        transform: none !important;
+    }
+
+    html,
+    body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    body {
+        position: relative;
+    }
+}
